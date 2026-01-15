@@ -1,0 +1,7 @@
+bill_id,appointment_id,treatment_cost,payment_amount,payment_mode
+B005,A005,1500,1500,UPI
+B013,A013,3500,3000,UPI
+B015,A015,7000,7000,Cash
+B016,A016,5500,5500,UPI
+B018,A018,2500,2500,Cash
+B020,A020,9000,9000,Card

@@ -1,0 +1,27 @@
+doctor_id,doctor_name,department,experience_years
+D01,Dr Sharma,Cardiology,12
+D01,Dr S. Sharma,Cardio,15
+D02,Dr Verma,Orthopedic,8
+D03,Dr Khan,Neurology,15
+D04,Dr Rao,Dermatology,5
+D05,Dr Mehta,Cardiology,0
+D06,Dr Singh,Orthopedic,-3
+D07,,Neurology,10
+D08,Dr Patel,ENT,7
+D09,Dr Iyer,Pediatrics,20
+D10,Dr Das,Cardiology,
+D11,Dr Bose,Oncology,18
+D12,Dr Jain,Orthopedic,6
+D13,Dr Roy,Dermatology,2
+D14,Dr Nair,ENT,9
+D15,Dr Ali,Neurology,11
+D16,Dr Kapoor,Cardiology,25
+D17,Dr Malhotra,Cardiology,55
+D18,Dr Chatterjee,Neuro,14
+D19,Dr Gupta,Orthopaedics,8
+D20,Dr Sen,Oncology,0
+D21,Dr Banerjee,,17
+D22,Dr Kaur,Pediatrics,-1
+D23,Unknown,ENT,5
+D24,Dr Thomas,General Medicine,12
+D25,Dr Ahmed,Cardiology,3

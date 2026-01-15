@@ -1,0 +1,42 @@
+patient_id,patient_name,gender,age,phone,email,city
+P001,Amit Kumar,M,34,9876543210,amit@gmail.com,Delhi
+P001,Amit K.,Male,35,9876543210,amit@gmail,delhi
+P002,Neha Sharma,Female,0,99999,neha@@mail.com,Mumbai
+P003,Rahul Singh,M,150,,rahul.mail.com,Delhi
+P004,,Male,45,9876500000,,Pune
+P005,Priya,F,29,abcdef,priya@gmail.com,Bangalore
+P006,Arjun,M,-5,9123456789,arjun@gmail.com,Delhi
+P007,Kavya,F,26,9876549999,kavya@gmail.com,Chennai
+P008,Rohit,M,40,,rohit@gmail,Delhi
+P009,Sneha,F,33,9876501111,sneha@gmail.com,Mumbai
+P010,Unknown,,55,9876502222,unknown@mail.com,Delhi
+P011,Ankit,M,60,9876503333,ankit@mail,Delhi
+P012,Riya,F,22,9876504444,riya@gmail.com,Jaipur
+P013,Suresh,M,75,,suresh@gmail.com,Kolkata
+P014,Pooja,F,28,9876505555,,Pune
+P015,Manoj,M,48,12345,manoj@gmail.com,Mumbai
+P016,Deepa,F,35,9876506666,deepa@gmail.com,Chennai
+P017,Karan,M,90,9876507777,karan@mail.com,Delhi
+P018,Nisha,F,18,,nisha@gmail.com,Delhi
+P019,Vikram,M,52,9876508888,,Bangalore
+P020,Sunita,F,65,9876509999,sunita@gmail.com,Jaipur
+P021,Ramesh,M,0,9876501212,ramesh@gmail.com,Delhi
+P022,Meena,F,110,,meena@mail.com,Pune
+P023,Ashok,M,41,9876501313,ashok@gmail.com,Delhi
+P024,Komal,F,27,abcd,komal@gmail.com,Mumbai
+P025,Sanjay,M,58,,sanjay@gmail,Chennai
+P026,Payal,F,31,9876501414,payal@mail.com,Bangalore
+P027,Nitin,M,44,9876501515,,Delhi
+P028,Anjali,F,36,9999999999,anjali@gmail.com,Pune
+P029,Raj,M,62,9876501616,raj@mail,Jaipur
+P030,Tina,F,24,,tina@gmail.com,Delhi
+P031,Ajay,M,39,9876501717,ajay@gmail.com,Mumbai
+P032,Shweta,F,29,9876501818,shweta@mail.com,Delhi
+P033,Mohan,M,71,,mohan@gmail.com,Kolkata
+P034,Rekha,F,54,9876501919,rekha@gmail.com,Chennai
+P035,Dinesh,M,-1,9876502020,dinesh@gmail.com,Delhi
+P036,Suman,F,47,,suman@mail.com,Pune
+P037,Harsh,M,33,9876502121,harsh@gmail.com,Bangalore
+P038,Isha,F,21,9876502223,isha@gmail.com,Delhi
+P039,Yogesh,M,66,,yogesh@mail.com,Mumbai
+P040,Preeti,F,38,9876502323,,Delhi

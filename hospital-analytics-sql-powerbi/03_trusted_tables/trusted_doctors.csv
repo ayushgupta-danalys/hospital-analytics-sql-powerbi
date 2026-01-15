@@ -1,0 +1,16 @@
+doctor_id,doctor_name,department,experience_years
+D02,"Dr Verma",Orthopedic,8
+D03,"Dr Khan",Neurology,15
+D04,"Dr Rao",Dermatology,5
+D08,"Dr Patel",ENT,7
+D09,"Dr Iyer",Pediatrics,20
+D11,"Dr Bose",Oncology,18
+D12,"Dr Jain",Orthopedic,6
+D13,"Dr Roy",Dermatology,2
+D14,"Dr Nair",ENT,9
+D15,"Dr Ali",Neurology,11
+D16,"Dr Kapoor",Cardiology,25
+D18,"Dr Chatterjee",Neurology,14
+D19,"Dr Gupta",Orthopedic,8
+D24,"Dr Thomas","General Medicine",12
+D25,"Dr Ahmed",Cardiology,3
